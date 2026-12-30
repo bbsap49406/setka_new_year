@@ -1,11 +1,11 @@
 const story = {
   intro: {
-    background: "images/intro-bg.jpg",
-    text: "Это начало истории. Здесь будет первый текст, который увидит игрок после нажатия «Новая игра»."
+    background: "images/test image.jpg",
+    text: "Вы просыпаетесь под столом конференц-зала Зоны 19. Вы не помните, как здесь оказались, и почему по вашей голове ползает карликовая мартышка."
   },
   choice: {
-    background: "images/choice-bg.jpg",
-    text: "Перед вами три возможности. Как вы поступите?",
+    background: "images/test image.jpg",
+    text: "Собравшись с силами, вы поднимаетесь, вытряхиваете оливье из карманов и решаете осмотреться. Куда хотите заглянуть?",
     options: [
       { label: "Первый вариант", branch: "first" },
       { label: "Второй вариант", branch: "second" },
@@ -15,20 +15,33 @@ const story = {
   branches: {
     first: {
       background: "images/branch-one-bg.jpg",
-      character: "images/branch-one-character.png",
-      characterAlt: "Персонаж первого варианта",
+      character: {
+          image: "images/branch-one-character.png",
+          scale: 1,
+          x: 0,
+          y: 0
+      },
       text: "Текст первой ветки. Здесь игрок увидит отдельный фон, спрайт и эту реплику."
     },
     second: {
       background: "images/branch-two-bg.jpg",
-      character: "images/branch-two-character.png",
+      character: {
+          image: "images/branch-one-character.png",
+          scale: 1,
+          x: 0,
+          y: 0
+      },
       characterAlt: "Персонаж второго варианта",
       text: "Текст второй ветки. Эта сцена использует собственные изображения."
     },
     third: {
       background: "images/branch-three-bg.jpg",
-      character: "images/branch-three-character.png",
-      characterAlt: "Персонаж третьего варианта",
+      character: {
+          image: "images/branch-one-character.png",
+          scale: 1,
+          x: 0,
+          y: 0
+      },
       text: "Текст третьей ветки. Её фон и спрайт не зависят от остальных вариантов."
     }
   }
