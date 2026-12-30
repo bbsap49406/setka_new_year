@@ -1,4 +1,3 @@
-// РЕДАКТИРУЙ ТЕКСТЫ И ПУТИ К КАРТИНКАМ В ОБЪЕКТЕ story НИЖЕ.
 const story = {
   intro: {
     background: "images/intro-bg.jpg",
