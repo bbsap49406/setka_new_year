@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Название игры</title><link rel="stylesheet" href="style.css"><script src="script.js" defer></script>
+</head>
+<body>
+<div class="fireflies" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+<main class="game">
+<section class="screen title-screen" id="title-screen">
+  <div class="title-content"><p class="eyebrow">ИНТЕРАКТИВНАЯ ИСТОРИЯ</p><h1>Название игры</h1>
+  <nav class="main-menu">
+    <button class="menu-button" id="new-game-button">Новая игра</button>
+    <button class="menu-button" data-open-settings>Настройки</button>
+    <button class="menu-button" id="authors-button">Авторы</button>
+  </nav></div>
+</section>
+<section class="screen settings-screen" id="settings-screen" hidden>
+  <div class="simple-panel"><p class="eyebrow">ПАРАМЕТРЫ</p><h2>Настройки</h2>
+    <label class="setting"><span>Музыка</span><input type="checkbox" id="music-toggle" checked><span class="toggle"></span></label>
+    <label class="setting"><span>Мигание огоньков</span><input type="checkbox" id="fireflies-toggle" checked><span class="toggle"></span></label>
+    <button class="action-button" id="settings-back-button">Назад</button>
+  </div>
+</section>
+<section class="screen authors-screen" id="authors-screen" hidden>
+  <div class="simple-panel"><p class="eyebrow">СОЗДАТЕЛИ</p><h2>Авторы</h2>
+    <div class="authors-text"><p>Здесь будет текст об авторах игры.</p><p>Сценарий — Имя</p><p>Оформление — Имя</p><p>Разработка — Имя</p></div>
+    <button class="action-button" id="authors-back-button">Назад</button>
+  </div>
+</section>
+<section class="screen story-screen" id="intro-screen" hidden>
+  <div class="story-background" id="intro-background"></div>
+  <button class="settings-corner" data-open-settings aria-label="Настройки">⚙</button>
+  <div class="story-ui"><div class="text-panel"><p class="story-text" id="intro-text"></p>
+    <div class="panel-footer"><span class="continue-hint">Продолжить</span><button class="action-button" id="intro-next-button">Далее</button></div>
+  </div></div>
+</section>
+<section class="screen choice-screen" id="choice-screen" hidden>
+  <div class="choice-background" id="choice-background"></div>
+  <button class="settings-corner" data-open-settings aria-label="Настройки">⚙</button>
+  <div class="choice-ui"><div class="choice-panel"><p class="story-text" id="choice-text"></p><div class="choices" id="choices"></div></div></div>
+</section>
+<section class="screen story-screen branch-screen" id="branch-screen" hidden>
+  <div class="story-background" id="branch-background"></div>
+  <button class="settings-corner" data-open-settings aria-label="Настройки">⚙</button>
+  <div class="character-layer"><img id="branch-character" class="character-sprite" src="" alt=""></div>
+  <div class="story-ui"><div class="text-panel"><p class="story-text" id="branch-text"></p>
+    <div class="panel-footer"><span class="continue-hint">Продолжить</span><button class="action-button" id="branch-next-button" disabled title="Здесь позже можно подключить следующий экран">Далее</button></div>
+  </div></div>
+</section>
+</main>
+<audio id="background-music" src="audio/music.mp3" loop preload="none"></audio>
+</body></html>
