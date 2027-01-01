@@ -233,9 +233,9 @@ const story = {
     character: {
       image: "images/gay.png",
       alt: "Gay",
-      scale: 2.0,
+      scale: 4.0,
       x: 0,
-      y: -170
+      y: -80
     },
     jump: true,
     text: "Клеф: Брайт, слезь с меня, иначе я сейчас обоссусь. Последняя бутылка шампанского явно была лишней.",
@@ -247,9 +247,9 @@ const story = {
     character: {
       image: "images/gay.png",
       alt: "Gay",
-      scale: 2.0,
+      scale: 4.0,
       x: 0,
-      y: -170
+      y: -80
     },
     text: "Брайт: Можешь обоссаться, я разрешаю. У меня всё болит после конкурса танцев, я и пальцем сейчас не пошевелю.",
     next: "gay3"
@@ -260,9 +260,9 @@ const story = {
     character: {
       image: "images/gay.png",
       alt: "Gay",
-      scale: 2.0,
+      scale: 4.0,
       x: 0,
-      y: -170
+      y: -80
     },
     text: "Клеф: Вот засранец.",
     next: "tree3"
