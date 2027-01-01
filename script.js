@@ -350,7 +350,7 @@ twin: {
     next: "crow1"
   },
   
-  crow: {
+  crow1: {
     background: "images/main.png",
     character: {
       image: "images/crow.PNG",
