@@ -1,6 +1,6 @@
 :root{color-scheme:dark;--ink:#C92C2C;--muted:#b9b5ae;--gold:#d0b27c;--panel:rgba(13,14,19,.91);--border:rgba(224,204,164,.42);font-family:Georgia,"Times New Roman",serif}
 *{box-sizing:border-box}[hidden]{display:none!important}html,body{width:100%;min-width:320px;min-height:100%;margin:0}
-body{min-height:100vh;min-height:100dvh;overflow:hidden;background:#c92020;color:var(--ink)}button,input{font:inherit}button{color:inherit}
+body{min-height:100vh;min-height:100dvh;overflow:hidden;background:#101116;color:var(--ink)}button,input{font:inherit}button{color:inherit}
 .game,.screen{position:relative;width:100%;min-height:100vh;min-height:100dvh}.screen{overflow:hidden;animation:appear .4s ease both}
 .title-screen{display:grid;place-items:center;background:radial-gradient(ellipse at 50% 38%,#42414a,#24252e 48%,#101116 100%)}
 .title-content{width:min(90%,540px);text-align:center}.eyebrow{margin:0 0 14px;color:var(--gold);font:12px Arial,sans-serif;letter-spacing:.24em}
