@@ -72,7 +72,7 @@ const story = {
       alt: "Andrew + Flamel",
       scale: 2.0,
       x: 0,
-      y: -200
+      y: -170
     },
     text: "*бдзябдбдбульбульбуль грррррбульбуль",
     next: "drew1"
@@ -85,7 +85,7 @@ const story = {
       alt: "Andrew + Flamel",
       scale: 2.0,
       x: 0,
-      y: -200
+      y: -170
     },
     text: "Вы решаете не мешать Эндрю и Фламелю выяснять отношения.",
     next: "table2"
@@ -96,9 +96,9 @@ const story = {
     character: {
       image: "images/jeremy.PNG",
       alt: "Chudov",
-      scale: 1.7,
+      scale: 1.9,
       x: 0,
-      y: -200
+      y: -220
     },
     text: "Джереми Развлечудов: Ого. Привет-привет, друг! Счастливого Рождества.",
     next: "jerry1"
@@ -109,9 +109,9 @@ const story = {
     character: {
       image: "images/jeremy.PNG",
       alt: "Chudov",
-      scale: 1.7,
+      scale: 1.9,
       x: 0,
-      y: -200
+      y: -220
     },
     text: "Джереми Развлечудов: Не спрашивай, почему я здесь.",
     next: "table2"
@@ -120,7 +120,7 @@ const story = {
   gale: {
     background: "images/main.png",
     character: {
-      image: "images/main.png",
+      image: "images/gale.png",
       alt: "Gale",
       scale: 1.5,
       x: 0,
@@ -169,11 +169,11 @@ const story = {
   }, 
 
   bumaro1: {
-    background: "images/rest.png",
+    background: "images/main.png",
     character: {
       image: "images/bumaro.png",
       alt: "Bumaro",
-      scale: 1.5,
+      scale: 1.7,
       x: 0,
       y: -100
     },
@@ -182,7 +182,7 @@ const story = {
   }, 
   
   tree3: {
-    background: "images/rest.png",
+    background: "images/main.png",
     text: "Куда хотите заглянуть?",
     choices: [
       { label: "Посмотреть под ёлку", next: "gay" },
@@ -192,7 +192,7 @@ const story = {
   },
 
   gay: {
-    background: "images/test image.jpg",
+    background: "images/main.jpg",
     text: "Вы чувствуете, что чуть на кого-то не наступили...",
     next: "gay1"
   },
@@ -202,9 +202,9 @@ const story = {
     character: {
       image: "images/gay.png",
       alt: "Gay",
-      scale: 1.7,
+      scale: 2.0,
       x: 0,
-      y: -300
+      y: -220
     },
     text: "Клеф: Брайт, слезь с меня, иначе я сейчас обоссусь. Последняя бутылка шампанского явно была лишней.",
     next: "gay2"
@@ -215,9 +215,9 @@ const story = {
     character: {
       image: "images/gay.png",
       alt: "Gay",
-      scale: 1.7,
+      scale: 2.0,
       x: 0,
-      y: -300
+      y: -220
     },
     text: "Брайт: Можешь обоссаться, я разрешаю. У меня всё болит после конкурса танцев, я и пальцем сейчас не пошевелю.",
     next: "gay3"
@@ -228,9 +228,9 @@ const story = {
     character: {
       image: "images/gay.png",
       alt: "Gay",
-      scale: 1.7,
+      scale: 2.0,
       x: 0,
-      y: -300
+      y: -220
     },
     text: "Клеф: Вот засранец.",
     next: "tree3"
@@ -247,9 +247,9 @@ const story = {
     character: {
       image: "images/nataosobist.PNG",
       alt: "Bist",
-      scale: 1.7,
+      scale: 1.9,
       x: 0,
-      y: -300
+      y: -200
     },
     text: "Наталья: Вы задержаны за подозрение в соучастии духу нового года!",
     next: "bist2"
@@ -260,9 +260,9 @@ const story = {
     character: {
       image: "images/nataosobist.PNG",
       alt: "Bist",
-      scale: 1.7,
+      scale: 1.9,
       x: 0,
-      y: -300
+      y: -200
     },
     text: "Особист: Дальше проход закрыт!",
     next: "bist3"
@@ -273,9 +273,9 @@ const story = {
     character: {
       image: "images/nataosobist.PNG",
       alt: "Bist",
-      scale: 1.7,
+      scale: 1.9,
       x: 0,
-      y: -300
+      y: -200
     },
     text: "Заплатив штраф за несанкционированное праздничное настроение, вы удаляетесь.",
     next: "tree3"
@@ -292,9 +292,9 @@ const story = {
     character: {
       image: "images/screen.png",
       alt: "Screen",
-      scale: 1.7,
+      scale: 1.6,
       x: 0,
-      y: -300
+      y: -250
     },
     text: "Вы слышите тяжёлое дыхание Скринрайтера и не чувствуете ничего хорошего по этому поводу.",
     next: "window1"
@@ -342,9 +342,9 @@ twin: {
     character: {
       image: "images/crow.PNG",
       alt: "crow",
-      scale: 1.7,
+      scale: 2.5,
       x: 0,
-      y: -300
+      y: -150
     },
     text: "Кроу: Хрррр мимими... Хррр мимими...",
     next: "crow1"
@@ -355,9 +355,9 @@ twin: {
     character: {
       image: "images/crow.PNG",
       alt: "crow",
-      scale: 1.7,
+      scale: 2.5,
       x: 0,
-      y: -300
+      y: -150
     },
     text: "Вы решаете его не будить.",
     next: "window1"
@@ -374,9 +374,9 @@ twin: {
     character: {
       image: "images/cain.png",
       alt: "cain",
-      scale: 1.7,
+      scale: 1.9,
       x: 0,
-      y: -300
+      y: -230
     },
     text: "Каин: Господи, дай мне сил пережить это утро...",
     next: "cable2"
@@ -387,9 +387,9 @@ cable2: {
     character: {
       image: "images/cain.png",
       alt: "cain",
-      scale: 1.7,
+      scale: 1.9,
       x: 0,
-      y: -300
+      y: -230
     },
     text: "Каин: И, пожалуйста, сделай так, чтобы Авель сегодня молчал.",
     next: "cable3"
@@ -400,9 +400,9 @@ cable3: {
     character: {
       image: "images/abel.png",
       alt: "abel",
-      scale: 1.7,
+      scale: 1.9,
       x: 0,
-      y: -300
+      y: -230
     },
     text: "Авель: С Новым годом, ублюдок!",
     next: "cable4"
@@ -413,9 +413,9 @@ cable4: {
     character: {
       image: "images/abel.png",
       alt: "abel",
-      scale: 1.7,
+      scale: 1.9,
       x: 0,
-      y: -300
+      y: -230
     },
     text: "Авель: Чего смотришь? Тебе тоже могу показать!",
     next: "window1"
