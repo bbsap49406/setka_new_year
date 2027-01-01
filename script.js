@@ -1,4 +1,3 @@
-
 const story = {
   intro: {
     background: "images/under.png",
