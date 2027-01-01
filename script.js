@@ -572,6 +572,90 @@ cable4: {
       ]
   },  
   
+  king: {
+    background: "images/rest.png",
+    character: {
+      image: "images/king.png",
+      alt: "king",
+      scale: 1.9,
+      x: 0,
+      y: -230
+    },
+    text: "(Кажется, он занят. Не следует его беспокоить.)",
+    next: "rest"
+  },
+  
+  o511: {
+    background: "images/rest.png",
+    character: {
+      image: "images/spark.png",
+      alt: "o511",
+      scale: 1.9,
+      x: 0,
+      y: -230
+    },
+    text: "O5-11 'Искра': Три случая слепоты из-за контрафактной алкогольной продукции, несколько десятков случаев пьяных драк и поножовщин, и 30 случаев травматической ампутации рук и глаз из-за пиротехники. Можно хоть ОДИН спокойный Новый год?",
+    next: "rest"
+  },
+  
+  dado: {
+    background: "images/rest.png",
+    character: {
+      image: "images/dado.png",
+      alt: "dado",
+      scale: 1.9,
+      x: 0,
+      y: -230
+    },
+    text: "дадо: прив, праздник закончиться, а бизнес дадо нет",
+    next: "dado1"
+  },
+
+  dado1: {
+    background: "images/rest.png",
+    character: {
+      image: "images/dado.png",
+      alt: "dado",
+      scale: 1.9,
+      x: 0,
+      y: -230
+    },
+    text: "дадо: ты доверяешь дадо?",
+    next: "dado2"
+  },
+  
+  dado2: {
+    background: "images/rest.png",
+    text: "С полными карманами таблеток, о свойствах которых вы не знаете ничего, вы отходите в сторону.",
+    next: "rest"
+  },
+  
+  couch: {
+    background: "images/rest.png",
+    character: {
+      image: "images/lear.png",
+      alt: "lear",
+      scale: 1.9,
+      x: 0,
+      y: -230
+    },
+    text: "Д-р. Шрёдингер: Хррр мимми... Хррр мимими...",
+    next: "couch1"
+  },
+
+  couch1: {
+    background: "images/rest.png",
+    character: {
+      image: "images/507.png",
+      alt: "lear",
+      scale: 1.9,
+      x: 0,
+      y: -230
+    },
+    text: "SCP-507: Этот Новый Год я всё-таки встретил в своей реальности.",
+    next: "rest"
+  },
+  
   cell: {
     background: "images/035bg.png",
     text: "Хорошо, что на Новый Год нарушения условий содержания не так страшны. Наверное.",
