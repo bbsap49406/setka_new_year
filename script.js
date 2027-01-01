@@ -42,7 +42,7 @@ const story = {
   },
   
   rat1: {
-    background: "images/test image.jpg",
+    background: "images/table.jpg",
     character: {
       image: "images/rat.png",
       alt: "R.A.T.",
@@ -144,19 +144,19 @@ const story = {
   },
   
   tree: {
-    background: "images/closet.jpg",
+    background: "images/tree.png",
     text: "Ёлка сверкает разноцветными огоньками, радуя глаз в полутёмном главном зале.",
     next: "tree1"
   },
   
   tree1: {
-    background: "images/closet.jpg",
+    background: "images/tree.png",
     text: "К сожалению, вам трудно насладиться её красотой из-за чьего-то недовольного ворчания.",
     next: "bumaro"
   },
   
   bumaro: {
-    background: "images/rest.png",
+    background: "images/tree.png",
     character: {
       image: "images/bumaro.png",
       alt: "Bumaro",
@@ -169,7 +169,7 @@ const story = {
   }, 
 
   bumaro1: {
-    background: "images/main.png",
+    background: "images/tree.png",
     character: {
       image: "images/bumaro.png",
       alt: "Bumaro",
@@ -192,97 +192,97 @@ const story = {
   },
 
   gay: {
-    background: "images/main.jpg",
+    background: "images/tree.png",
     text: "Вы чувствуете, что чуть на кого-то не наступили...",
     next: "gay1"
   },
 
   gay1: {
-    background: "images/rest.png",
+    background: "images/undertree.png",
     character: {
       image: "images/gay.png",
       alt: "Gay",
       scale: 2.0,
       x: 0,
-      y: -220
+      y: -170
     },
     text: "Клеф: Брайт, слезь с меня, иначе я сейчас обоссусь. Последняя бутылка шампанского явно была лишней.",
     next: "gay2"
   },
 
   gay2: {
-    background: "images/rest.png",
+    background: "images/undertree.png",
     character: {
       image: "images/gay.png",
       alt: "Gay",
       scale: 2.0,
       x: 0,
-      y: -220
+      y: -170
     },
     text: "Брайт: Можешь обоссаться, я разрешаю. У меня всё болит после конкурса танцев, я и пальцем сейчас не пошевелю.",
     next: "gay3"
   },
   
    gay3: {
-    background: "images/rest.png",
+    background: "images/undertree.png",
     character: {
       image: "images/gay.png",
       alt: "Gay",
       scale: 2.0,
       x: 0,
-      y: -220
+      y: -170
     },
     text: "Клеф: Вот засранец.",
     next: "tree3"
   },
 
   bist: {
-    background: "images/test image.jpg",
+    background: "images/tree.png",
     text: "Только заглянув за ёлку, вы поняли: ОВБ не дремлет.",
     next: "bist1"
   },
 
   bist1: {
-    background: "images/rest.png",
+    background: "images/tree.png",
     character: {
       image: "images/nataosobist.PNG",
       alt: "Bist",
-      scale: 1.9,
+      scale: 1.7,
       x: 0,
-      y: -200
+      y: -150
     },
     text: "Наталья: Вы задержаны за подозрение в соучастии духу нового года!",
     next: "bist2"
   },
 
   bist2: {
-    background: "images/rest.png",
+    background: "images/tree.png",
     character: {
       image: "images/nataosobist.PNG",
       alt: "Bist",
-      scale: 1.9,
+      scale: 1.7,
       x: 0,
-      y: -200
+      y: -150
     },
     text: "Особист: Дальше проход закрыт!",
     next: "bist3"
   },
 
   bist3: {
-    background: "images/rest.png",
+    background: "images/tree.png",
     character: {
       image: "images/nataosobist.PNG",
       alt: "Bist",
-      scale: 1.9,
+      scale: 1.7,
       x: 0,
-      y: -200
+      y: -150
     },
     text: "Заплатив штраф за несанкционированное праздничное настроение, вы удаляетесь.",
     next: "tree3"
   },
   
   window: {
-    background: "images/rest.png",
+    background: "images/main.png",
     text: "На улице всё ещё темно: видимо, сейчас раннее утро. Вы решаете протереть окно...",
     next: "screen"
   },
@@ -292,23 +292,55 @@ const story = {
     character: {
       image: "images/screen.png",
       alt: "Screen",
-      scale: 1.6,
+      scale: 1.5,
       x: 0,
-      y: -250
+      y: -200
     },
     text: "Вы слышите тяжёлое дыхание Скринрайтера и не чувствуете ничего хорошего по этому поводу.",
     next: "window1"
   },
 
   window1: {
-    background: "images/rest.png",
+    background: "images/main.png",
     text: "Чтобы забыть о произошедшем, вы решаете осмотреться дальше.",
     choices: [
       { label: "Идти на шёпот", next: "twin" },
       { label: "Идти на храп", next: "crow" },
       { label: "Идти на крики", next: "cable" },
+      { label: "Идти на вдох", next: "mur" },
       { label: "Вернуться", next: "choice1" }
       ]
+  },
+mur: {
+  background: "images/main.png",
+  text: "В ноздри ударяет знакомый запах сигарет.",
+  next: "mur1"
+},
+
+mur1: {
+    background: "images/main.png",
+    character: {
+      image: "images/murphy.png",
+      alt: "Murphy",
+      scale: 1.5,
+      x: 0,
+      y: -200
+    },
+    text: "Закон Мёрфи: Даже такому парню, как я, нужен отдых. Хоть и такой маленький.",
+    next: "mur2"
+  },
+  
+ mur2: {
+    background: "images/main.png",
+    character: {
+      image: "images/murphy.png",
+      alt: "Murphy",
+      scale: 1.5,
+      x: 0,
+      y: -200
+    },
+    text: "Закон Мёрфи: Ты хочешь сигарету? Прости, это была последняя у меня.",
+    next: "window1"
   },
   
 twin: {
@@ -357,7 +389,7 @@ twin: {
       alt: "crow",
       scale: 2.5,
       x: 0,
-      y: -150
+      y: -50
     },
     text: "Вы решаете его не будить.",
     next: "window1"
@@ -419,6 +451,279 @@ cable4: {
     },
     text: "Авель: Чего смотришь? Тебе тоже могу показать!",
     next: "window1"
+  },
+
+  hallway: {
+    background: "images/hallway.png",
+    text: "В коридоре, кажется, до сих пор царит праздничная атмосфера.",
+    next: "hallway1"
+  },
+
+  hallway1: {
+    background: "images/hallway.png",
+    character: {
+      image: "images/lament.png",
+      alt: "lament",
+      scale: 1.9,
+      x: 0,
+      y: -230
+    },
+    text: "Ламент: ...\n(Видимо, он неплохо провёл время с друзьями.)",
+    next: "hallway2"
+  },
+
+  hallway2: {
+    background: "images/hallway.png",
+    character: {
+      image: "images/dahlia.png",
+      alt: "dahlia",
+      scale: 1.9,
+      x: 0,
+      y: -230
+    },
+    text: "Д-р. Георгин: *нечленораздельные звуки*.",
+    next: "hallway3"
+  },
+  hallway3: {
+    background: "images/hallway.png",
+    text: "Вы решаете познакомиться с местной фауной.",
+    choices: [
+      { label: "Посмотреть наверх", next: "cimm" },
+      { label: "Пройти по коридору дальше", next: "blake" },
+      { label: "Подёргать за дверные ручки", next: "choice2" },
+      { label: "Вернуться", next: "choice1" }
+      ]
+  },
+
+  blake: {
+    background: "images/hallway.png",
+    character: {
+      image: "images/aliot.png",
+      alt: "aliot",
+      scale: 1.9,
+      x: 0,
+      y: -230
+    },
+    text: "Д-р. Алиот: Приехала навестить своих ребят. Зима была тяжёлая.",
+    next: "blake1"
+  },
+  
+  blake1: {
+    background: "images/hallway.png",
+    character: {
+      image: "images/aliot.png",
+      alt: "aliot",
+      scale: 1.9,
+      x: 0,
+      y: -230
+    },
+    text: "Пипа: *Крадёт из сумки бумаги.*\nД-р. Алиот: ЭЙ, ВЕРНИ!",
+    next: "hallway3"
+  },
+  
+ cimm: {
+    background: "images/hallway.png",
+    character: {
+      image: "images/cimmerian.png",
+      alt: "cimmerian",
+      scale: 1.9,
+      x: 0,
+      y: -230
+    },
+    text: "Д-р. Киммериан: Аккуратнее гирлянду сматывай, не дёргай её с корнем! А вы с ёлкой осторожнее, не поцарапайте стены, недавно же перекрасили!",
+    next: "cimm1"
+  },
+
+  cimm1: {
+    background: "images/hallway.png",
+    character: {
+      image: "images/cimmerian.png",
+      alt: "cimmerian",
+      scale: 1.9,
+      x: 0,
+      y: -230
+    },
+    text: "Д-р. Киммериан: О боже... *Замечает вас и поворачивает голову в вашу сторону.* А вы чего встали? Поздравляю с тем, что пережили вчерашний корпоратив... Хотя, судя по вам, корпоратив пережил вас, а не наоборот. Прошу, умойтесь.",
+    next: "hallway3"
+  },
+  
+  choice2: {
+    background: "images/hallway.png",
+    text: "Вы дергаете за ручки и обнаруживаете, что открыто несколько дверей. Какую хотите исследовать сначала?",
+    choices: [
+      { label: "Заглянуть в кладовую", next: "room" },
+      { label: "Зайти в кабинет", next: "office" },
+      { label: "Проверить комнату отдыха", next: "rest" },
+      { label: "Посетить камеру", next: "cell" },
+      { label: "На выход", next: "exit" },
+      { label: "Вернуться", next: "hallway3" }
+      ]
+  },
+
+  rest: {
+    background: "images/rest.png",
+    text: "В комнате отдыха тихо и уютно. Здесь хочется остаться на подольше.",
+    choices: [
+      { label: "Посидеть на диване", next: "couch" },
+      { label: "Посмотреть на незнакомца", next: "dado" },
+      { label: "Подойти к начальству", next: "o511" },
+      { label: "Проверить дальний угол", next: "king" },
+      { label: "Вернуться", next: "choice2" }
+      ]
+  },  
+  
+  cell: {
+    background: "images/035bg.png",
+    text: "Хорошо, что на Новый Год нарушения условий содержания не так страшны. Наверное.",
+    next: "cell1"
+  },
+
+  cell1: {
+    background: "images/035bg.png",
+    character: {
+      image: "images/035_pose№1.png",
+      alt: "035",
+      scale: 1.9,
+      x: 0,
+      y: -230
+    },
+    text: "SCP-035: ...Неплохо-неплохо. Не стоит в сравнение с тем терпким, элегантным вкусом Испании или Италии, но это лучше, чем ничего, всё-таки такое торжество!",
+    next: "cell2"
+  },
+  
+  cell2: {
+    background: "images/035bg.png",
+    character: {
+      image: "images/035_pose№2.png",
+      alt: "035",
+      scale: 1.9,
+      x: 0,
+      y: -230
+    },
+    text: "SCP-035: О, неужели пожаловали гости? Слушай, дружище, ты же достаточно прогулялся по комплексу, скажи, там уже всех накрыло? Ты, вроде, ничего, молодцом держишься. Мне бы хоть одну забродившую душу сыскать...",
+    next: "cell3"
+  },   
+
+  cell3: {
+    background: "images/035bg.png",
+    character: {
+      image: "images/035_pose№2.1.png",
+      alt: "035",
+      scale: 1.9,
+      x: 0,
+      y: -230
+    },
+    text: "SCP-035: Н3 ρ0бей, выπ3й ĉ0 мн0й, н3 π0ж4Л33шь!",
+    next: "choice2"
+  },   
+  
+  office: {
+    background: "images/office.PNG",
+    text: "Это первая светлая комната, в которой вы побывали за время своих приключений.",
+    next: "office1"
+  },
+
+  office1: {
+    background: "images/office.PNG",
+    character: {
+      image: "images/marion.png",
+      alt: "marion",
+      scale: 1.9,
+      x: 0,
+      y: -230
+    },
+    text: "Мэрион Уиллер: Хотя бы раз в году они всё-таки собирают отдел иронии.",
+    next: "office2"
+  },
+
+  office2: {
+    background: "images/office.PNG",
+    character: {
+      image: "images/marion.png",
+      alt: "marion",
+      scale: 1.9,
+      x: 0,
+      y: -230
+    },
+    text: "Вы согласно киваете, затем переводите взгляд в другой конец кабинета.",
+    next: "office3"
+  },
+
+  office3: {
+    background: "images/office.PNG",
+    character: {
+      image: "images/sheen.png",
+      alt: "sheen",
+      scale: 1.9,
+      x: 0,
+      y: -230
+    },
+    text: "Д-р. Риильныст: ...",
+    next: "choice2"
+  },
+  
+  room: {
+    background: "images/closet.png",
+    text: "В кладовке темно, но наудивление уютно. Кажется, даже здесь можно обнаружить неизвестные формы жизни.",
+    next: "room1"
+  }, 
+
+  room1: {
+    background: "images/closet.png",
+    character: {
+      image: "images/talloran.png",
+      alt: "talloran",
+      scale: 1.9,
+      x: 0,
+      y: -230
+    },
+    text: "Исс. Таллоран: Они пытались запретить мне пить, сволочи!",
+    next: "room2"
+  },
+
+  room2: {
+    background: "images/closet.png",
+    character: {
+      image: "images/3999.png",
+      alt: "3999",
+      scale: 1.9,
+      x: 0,
+      y: -230
+    },
+    text: "SCP-3999: ...",
+    next: "room3"
+  },
+
+  room3: {
+    background: "images/closet.png",
+    text: "В тишине кладовки раздаётся негромкий храп.",
+    next: "room4"
+  },
+
+  room4: {
+    background: "images/closet.png",
+    character: {
+      image: "images/skirk.png",
+      alt: "skirk",
+      scale: 1.9,
+      x: 0,
+      y: -230
+    },
+    text: "Д-р. Штридт: Хррр мимими... Хррр мимими...",
+    next: "room5"
+  },
+
+  room5: {
+    background: "images/closet.png",
+    character: {
+      image: "images/skirk.png",
+      alt: "skirk",
+      scale: 1.9,
+      x: 0,
+      y: -230
+    },
+    text: "(Он стучался в дверь, но никто не пришёл.)",
+    next: "choice2"
   },
   
   ending: {
