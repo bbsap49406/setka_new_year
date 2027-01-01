@@ -1,3 +1,4 @@
+
 const story = {
   intro: {
     background: "images/test image.jpg",
@@ -9,18 +10,9 @@ const story = {
     background: "images/test image.jpg",
     text: "Собравшись с силами, вы поднимаетесь, вытряхиваете оливье из карманов и решаете осмотреться. Куда хотите заглянуть?",
     choices: [
-      {
-        label: "Первый вариант",
-        next: "first"
-      },
-      {
-        label: "Второй вариант",
-        next: "second"
-      },
-      {
-        label: "Третий вариант",
-        next: "third"
-      }
+      { label: "Первый вариант", next: "first" },
+      { label: "Второй вариант", next: "second" },
+      { label: "Третий вариант", next: "third" }
     ]
   },
 
@@ -78,6 +70,9 @@ const story = {
   }
 };
 
+
+// ЭЛЕМЕНТЫ САЙТА
+
 const screens = Object.fromEntries(
   ["title", "settings", "authors", "intro", "choice", "branch"].map(name => [
     name,
@@ -91,19 +86,17 @@ const firefliesToggle = document.getElementById("fireflies-toggle");
 
 const introNextButton = document.getElementById("intro-next-button");
 
-let branchNextButton = document.getElementById("branch-next-button");
+const branchNextButton = document.getElementById("branch-next-button");
 
-if (!branchNextButton) {
-  branchNextButton = document.createElement("button");
-  branchNextButton.id = "branch-next-button";
-  branchNextButton.className = "choice-button";
-  branchNextButton.textContent = "Далее";
-  screens.branch.append(branchNextButton);
-}
+
+// СОСТОЯНИЕ ИГРЫ
 
 let previousScreen = "title";
 let musicWasStarted = false;
 let currentSceneName = null;
+
+
+// ПЕРЕКЛЮЧЕНИЕ ЭКРАНОВ
 
 function showScreen(name) {
   Object.entries(screens).forEach(([key, element]) => {
@@ -129,6 +122,9 @@ function closeSettings() {
   showScreen(previousScreen);
 }
 
+
+// ФОНОВЫЕ ИЗОБРАЖЕНИЯ
+
 function setBackground(elementId, path) {
   const element = document.getElementById(elementId);
 
@@ -138,6 +134,9 @@ function setBackground(elementId, path) {
     ? `url("${path}")`
     : "none";
 }
+
+
+// СПРАЙТЫ ПЕРСОНАЖЕЙ
 
 function clearCharacter() {
   const sprite = document.getElementById("branch-character");
@@ -185,6 +184,9 @@ function setCharacter(character) {
   sprite.hidden = false;
 }
 
+
+// СИСТЕМА СЦЕН
+
 function showScene(sceneName) {
   const scene = story[sceneName];
 
@@ -196,8 +198,10 @@ function showScene(sceneName) {
   currentSceneName = sceneName;
 
   // Начальная сцена
+
   if (sceneName === "intro") {
     setBackground("intro-background", scene.background);
+
     document.getElementById("intro-text").textContent = scene.text;
 
     clearCharacter();
@@ -208,12 +212,15 @@ function showScene(sceneName) {
     return;
   }
 
-  // Сцена с вариантами выбора
+  // Сцена выбора
+
   if (Array.isArray(scene.choices)) {
     setBackground("choice-background", scene.background);
+
     document.getElementById("choice-text").textContent = scene.text;
 
     const container = document.getElementById("choices");
+
     container.replaceChildren();
 
     scene.choices.forEach(option => {
@@ -242,7 +249,9 @@ function showScene(sceneName) {
   }
 
   // Обычная сцена
+
   setBackground("branch-background", scene.background);
+
   setCharacter(scene.character);
 
   document.getElementById("branch-text").textContent = scene.text;
@@ -251,6 +260,9 @@ function showScene(sceneName) {
 
   showScreen("branch");
 }
+
+
+// ПЕРЕХОД К СЛЕДУЮЩЕЙ СЦЕНЕ
 
 function advanceScene() {
   if (!currentSceneName) return;
@@ -262,9 +274,15 @@ function advanceScene() {
   showScene(scene.next);
 }
 
+
+// НОВАЯ ИГРА
+
 function startNewGame() {
   showScene("intro");
 }
+
+
+// МУЗЫКА
 
 function setMusicEnabled(enabled) {
   if (!enabled) {
@@ -274,10 +292,124 @@ function setMusicEnabled(enabled) {
   }
 }
 
-// Кнопки перехода между сценами
+
+// СВЕТЛЯЧКИ
+
+function setFirefliesEnabled(enabled) {
+  document.body.classList.toggle(
+    "fireflies-off",
+    !enabled
+  );
+}
+
+
+// СНЕГОПАД
+
+const snowContainer = document.createElement("div");
+
+snowContainer.id = "snow-container";
+
+document.body.appendChild(snowContainer);
+
+
+// Пути к изображениям снежинок
+
+const snowImages = [
+  "images/snowflake1.png",
+  "images/snowflake2.png",
+  "images/snowflake3.png",
+  "images/snowflake4.png",
+  "images/snowflake5.png",
+  "images/snowflake5.png",
+  "images/snowflake6.png"
+];
+
+
+// Настройки снегопада
+
+const snowSettings = {
+  interval: 150,
+  minSize: 10,
+  maxSize: 30,
+  minDuration: 7,
+  maxDuration: 15,
+  maxDrift: 100
+};
+
+
+function randomBetween(min, max) {
+  return Math.random() * (max - min) + min;
+}
+
+
+function createSnowflake() {
+  const snowflake = document.createElement("img");
+
+  snowflake.className = "snowflake";
+
+  snowflake.src = snowImages[
+    Math.floor(Math.random() * snowImages.length)
+  ];
+
+  snowflake.alt = "";
+  snowflake.draggable = false;
+
+  const size = randomBetween(
+    snowSettings.minSize,
+    snowSettings.maxSize
+  );
+
+  const duration = randomBetween(
+    snowSettings.minDuration,
+    snowSettings.maxDuration
+  );
+
+  const drift = randomBetween(
+    -snowSettings.maxDrift,
+    snowSettings.maxDrift
+  );
+
+  const rotation = randomBetween(-360, 360);
+
+  snowflake.style.left = Math.random() * 100 + "vw";
+
+  snowflake.style.width = size + "px";
+  snowflake.style.height = size + "px";
+
+  snowflake.style.animationDuration = duration + "s";
+
+  snowflake.style.setProperty(
+    "--drift",
+    drift + "px"
+  );
+
+  snowflake.style.setProperty(
+    "--rotation",
+    rotation + "deg"
+  );
+
+  snowContainer.appendChild(snowflake);
+
+  setTimeout(() => {
+    snowflake.remove();
+  }, duration * 1000);
+}
+
+
+// Запуск снегопада
+
+setInterval(createSnowflake, snowSettings.interval);
+
+
+// ОБРАБОТЧИКИ КНОПОК
+
+
+// Переходы между сценами
 
 introNextButton.addEventListener("click", advanceScene);
+
 branchNextButton.addEventListener("click", advanceScene);
+
 
 // Главное меню
 
@@ -291,19 +423,24 @@ document.getElementById("new-game-button").addEventListener("click", () => {
   startNewGame();
 });
 
+
 document.getElementById("authors-button").addEventListener("click", () => {
   showScreen("authors");
 });
 
+
 document.getElementById("settings-back-button").addEventListener("click", closeSettings);
+
 
 document.getElementById("authors-back-button").addEventListener("click", () => {
   showScreen("title");
 });
 
+
 document.querySelectorAll("[data-open-settings]").forEach(button => {
   button.addEventListener("click", openSettings);
 });
+
 
 // Настройки музыки
 
@@ -311,20 +448,16 @@ musicToggle.addEventListener("change", () => {
   setMusicEnabled(musicToggle.checked);
 });
 
+
 // Настройки светлячков
 
 firefliesToggle.addEventListener("change", () => {
-  document.body.classList.toggle(
-    "fireflies-off",
-    !firefliesToggle.checked
-  );
+  setFirefliesEnabled(firefliesToggle.checked);
 });
 
-document.body.classList.toggle(
-  "fireflies-off",
-  !firefliesToggle.checked
-);
+setFirefliesEnabled(firefliesToggle.checked);
 
-// Начальный экран
+
+// Запуск
 
 showScreen("title");
