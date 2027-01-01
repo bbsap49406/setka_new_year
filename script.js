@@ -409,9 +409,9 @@ twin: {
     character: {
       image: "images/crow.PNG",
       alt: "crow",
-      scale: 4.0,
+      scale: 3.0,
       x: 0,
-      y: -50
+      y: -20
     },
     text: "Кроу: Хрррр мимими... Хррр мимими...",
     next: "crow1"
@@ -424,7 +424,7 @@ twin: {
       alt: "crow",
       scale: 3.0,
       x: 0,
-      y: 0
+      y: -20
     },
     text: "Вы решаете его не будить.",
     next: "window1"
@@ -564,9 +564,9 @@ cable4: {
     character: {
       image: "images/cimmerian.png",
       alt: "cimmerian",
-      scale: 1.2,
+      scale: 1.0,
       x: 0,
-      y: -150
+      y: -100
     },
     text: "Д-р. Киммериан: Аккуратнее гирлянду сматывай, не дёргай её с корнем! А вы с ёлкой осторожнее, не поцарапайте стены, недавно же перекрасили!",
     next: "cimm1"
@@ -577,9 +577,9 @@ cable4: {
     character: {
       image: "images/cimmerian.png",
       alt: "cimmerian",
-      scale: 1.2,
+      scale: 1.0,
       x: 0,
-      y: -150
+      y: -100
     },
     jump: true,
     text: "Д-р. Киммериан: О боже... *Замечает вас и поворачивает голову в вашу сторону.* А вы чего встали? Поздравляю с тем, что пережили вчерашний корпоратив... Хотя, судя по вам, корпоратив пережил вас, а не наоборот. Прошу, умойтесь.",
@@ -720,9 +720,9 @@ cable4: {
     character: {
       image: "images/035_pose№1.png",
       alt: "035",
-      scale: 1.5,
+      scale: 1.4,
       x: 0,
-      y: -170
+      y: -130
     },
     text: "SCP-035: ...Неплохо-неплохо. Не стоит в сравнение с тем терпким, элегантным вкусом Испании или Италии, но это лучше, чем ничего, всё-таки такое торжество!",
     next: "cell2"
@@ -733,9 +733,9 @@ cable4: {
     character: {
       image: "images/035_pose№2.png",
       alt: "035",
-      scale: 1.5,
+      scale: 1.4,
       x: 0,
-      y: -170
+      y: -130
     },
     text: "SCP-035: О, неужели пожаловали гости? Слушай, дружище, ты же достаточно прогулялся по комплексу, скажи, там уже всех накрыло? Ты, вроде, ничего, молодцом держишься. Мне бы хоть одну забродившую душу сыскать...",
     next: "cell3"
@@ -746,9 +746,9 @@ cable4: {
     character: {
       image: "images/035_pose№2.1.png",
       alt: "035",
-      scale: 1.5,
+      scale: 1.4,
       x: 0,
-      y: -170
+      y: -130
     },
     jump: true,
     text: "SCP-035: Н3 ρ0бей, выπ3й ĉ0 мн0й, н3 π0ж4Л33шь!",
@@ -768,7 +768,7 @@ cable4: {
       alt: "marion",
       scale: 1.5,
       x: 0,
-      y: -170
+      y: -130
     },
     text: "Мэрион Уиллер: Хотя бы раз в году они всё-таки собирают отдел иронии.",
     next: "office2"
@@ -781,7 +781,7 @@ cable4: {
       alt: "marion",
       scale: 1.5,
       x: 0,
-      y: -170
+      y: -130
     },
     text: "Вы согласно киваете, затем переводите взгляд в другой конец кабинета.",
     next: "office3"
@@ -811,9 +811,9 @@ cable4: {
     character: {
       image: "images/talloran.png",
       alt: "talloran",
-      scale: 1.6,
+      scale: 1.5,
       x: 0,
-      y: -230
+      y: -170
     },
     jump: true,
     text: "Исс. Таллоран: Они пытались запретить мне пить, сволочи!",
@@ -844,9 +844,9 @@ cable4: {
     character: {
       image: "images/skirk.png",
       alt: "skirk",
-      scale: 1.5,
+      scale: 1.2,
       x: 0,
-      y: -230
+      y: -170
     },
     text: "Д-р. Штридт: Хррр мимими... Хррр мимими...",
     next: "room5"
@@ -857,9 +857,9 @@ cable4: {
     character: {
       image: "images/skirk.png",
       alt: "skirk",
-      scale: 1.6,
+      scale: 1.2,
       x: 0,
-      y: -230
+      y: -170
     },
     text: "(Он стучался в дверь, но никто не пришёл.)",
     next: "choice2"
@@ -876,9 +876,9 @@ cable4: {
     character: {
       image: "images/gibbs.png",
       alt: "gibbs",
-      scale: 1.5,
+      scale: 1.4,
       x: 0,
-      y: -170
+      y: -100
     },
     text: "Д-р. Гиббс: Меня с крыши выгнали, сказали чтобы я шла к себе в каюту, а не... шаталась где не попадя.",
     next: "exit2"
@@ -889,9 +889,9 @@ cable4: {
     character: {
       image: "images/gibbs.png",
       alt: "gibbs",
-      scale: 1.5,
+      scale: 1.4,
       x: 0,
-      y: -170
+      y: -100
     },
     jump: true,
     text: "Д-р. Гиббс: ...к слову, не советую туда выходить. Холодно.",
@@ -914,7 +914,7 @@ cable4: {
     background: "images/outside.png",
     character: {
       image: "images/sayan.png",
-      alt: "gibbs",
+      alt: "sayan",
       scale: 1.8,
       x: 0,
       y: -180
@@ -934,9 +934,9 @@ cable4: {
     character: {
       image: "images/benji.png",
       alt: "benji",
-      scale: 1.4,
+      scale: 1.2,
       x: 0,
-      y: -170
+      y: -100
     },
     text: "Д-р. Кондраки: *Он выглядит нетрезвым, но смотрит настолько недружелюбно, что с ним неохота начинать диалог.*",
     next: "outside4"
@@ -947,9 +947,9 @@ cable4: {
     character: {
       image: "images/benji.png",
       alt: "benji",
-      scale: 1.4,
+      scale: 1.2,
       x: 0,
-      y: -170
+      y: -100
     },
     jump: true,
     text: "Д-р. Кондраки: Тебе нечем заняться?! *Отворачивается, явно недовольный, что его потревожили.*",
