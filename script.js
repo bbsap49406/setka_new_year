@@ -95,7 +95,7 @@ const story = {
    jerry: {
     background: "images/outside.png",
     character: {
-      image: "images/jeremy.png",
+      image: "images/jeremy.PNG",
       alt: "Chudov",
       scale: 1.2,
       x: 0,
@@ -108,7 +108,7 @@ const story = {
    jerry1: {
     background: "images/outside.png",
     character: {
-      image: "images/jeremy.png",
+      image: "images/jeremy.PNG",
       alt: "Chudov",
       scale: 1.2,
       x: 0,
@@ -144,19 +144,99 @@ const story = {
     next: "table2"
   },
   
-  second: {
-    background: "images/branch-two-bg.jpg",
+  tree: {
+    background: "images/closet.jpg",
+    text: "Ёлка сверкает разноцветными огоньками, радуя глаз в полутёмном главном зале.",
+    next: "tree1"
+  },
+  
+  tree1: {
+    background: "images/closet.jpg",
+    text: "К сожалению, вам трудно насладиться её красотой из-за чьего-то недовольного ворчания.",
+    next: "bumaro"
+  },
+  
+  bumaro: {
+    background: "images/rest.png",
     character: {
-      image: "images/branch-two-character.png",
-      alt: "Персонаж второго варианта",
-      scale: 1,
+      image: "images/bumaro.png",
+      alt: "Bumaro",
+      scale: 1.5,
       x: 0,
-      y: 0
+      y: -100
     },
-    text: "Текст второй ветки.",
-    next: "common_scene"
+    text: "Роберт Бомейро: Ересь!",
+    next: "bumaro1"
+  }, 
+
+  bumaro1: {
+    background: "images/rest.png",
+    character: {
+      image: "images/bumaro.png",
+      alt: "Bumaro",
+      scale: 1.5,
+      x: 0,
+      y: -100
+    },
+    text: "Вы решаете не портить себе праздничное настроение и осмотреть ёлку получше.",
+    next: "tree3"
+  }, 
+  
+  tree3: {
+    background: "images/rest.png",
+    text: "Куда хотите заглянуть?",
+    choices: [
+      { label: "Посмотреть под ёлку", next: "gay" },
+      { label: "Исследовать шёпот из-за ёлки", next: "bist" },
+      { label: "Вернуться", next: "choice1" }
+      ]
   },
 
+  gay: {
+    background: "images/test image.jpg",
+    text: "Вы чувствуете, что чуть на кого-то не наступили...",
+    next: "gay1"
+  },
+
+  gay1: {
+    background: "images/rest.png",
+    character: {
+      image: "images/gay.png",
+      alt: "Gay",
+      scale: 1.5,
+      x: 0,
+      y: -100
+    },
+    text: "Клеф: Брайт, слезь с меня, иначе я сейчас обоссусь. Последняя бутылка шампанского явно была лишней.",
+    next: "gay2"
+  },
+
+  gay2: {
+    background: "images/rest.png",
+    character: {
+      image: "images/gay.png",
+      alt: "Gay",
+      scale: 1.5,
+      x: 0,
+      y: -100
+    },
+    text: "Брайт: Можешь обоссаться, я разрешаю. У меня всё болит после конкурса танцев, я и пальцем сейчас не пошевелю.",
+    next: "gay3"
+  },
+  
+   gay3: {
+    background: "images/rest.png",
+    character: {
+      image: "images/gay.png",
+      alt: "Gay",
+      scale: 1.5,
+      x: 0,
+      y: -100
+    },
+    text: "Клеф: Вот засранец.",
+    next: "tree3"
+  },
+  
   third: {
     background: "images/branch-three-bg.jpg",
     character: {
