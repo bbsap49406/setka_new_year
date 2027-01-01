@@ -11,7 +11,7 @@ const story = {
     choices: [
       { label: "Посмотреть на стол", next: "table" },
       { label: "Подойти к ёлке", next: "tree" },
-      { label: "Подойти к окну", next: "hallway" },
+      { label: "Подойти к окну", next: "window" },
       { label: "Выйти в коридор", next: "hallway" }
     ]
   },
@@ -268,32 +268,159 @@ const story = {
     next: "bist3"
   },
 
-  bist 3: {
-    background: "images/test image.jpg",
+  bist3: {
+    background: "images/rest.png",
+    character: {
+      image: "images/nataosobist.PNG",
+      alt: "Bist",
+      scale: 1.7,
+      x: 0,
+      y: -300
+    },
     text: "Заплатив штраф за несанкционированное праздничное настроение, вы удаляетесь.",
     next: "tree3"
   },
   
-  third: {
-    background: "images/branch-three-bg.jpg",
+  window: {
+    background: "images/rest.png",
+    text: "На улице всё ещё темно: видимо, сейчас раннее утро. Вы решаете протереть окно...",
+    next: "screen"
+  },
+
+  screen: {
+    background: "images/wall.png",
     character: {
-      image: "images/branch-three-character.png",
-      alt: "Персонаж третьего варианта",
-      scale: 1,
+      image: "images/screen.png",
+      alt: "Screen",
+      scale: 1.7,
       x: 0,
-      y: 0
+      y: -300
     },
-    text: "Текст третьей ветки.",
-    next: "common_scene"
+    text: "Вы слышите тяжёлое дыхание Скринрайтера и не чувствуете ничего хорошего по этому поводу.",
+    next: "window1"
   },
 
-  common_scene: {
-    background: "images/test image.jpg",
-    character: null,
-    text: "Вы закончили осмотр и возвращаетесь в конференц-зал. Независимо от того, куда вы ходили, вы снова оказываетесь здесь.",
-    next: "ending"
+  window1: {
+    background: "images/rest.png",
+    text: "Чтобы забыть о произошедшем, вы решаете осмотреться дальше.",
+    choices: [
+      { label: "Идти на шёпот", next: "twin" },
+      { label: "Идти на храп", next: "crow" },
+      { label: "Идти на крики", next: "cable" },
+      { label: "Вернуться", next: "choice1" }
+      ]
+  },
+  
+twin: {
+  background: "images/main.png",
+  character: {
+      image: "images/twin1.png",
+      alt: "twin",
+      scale: 1.7,
+      x: 0,
+      y: -300
+    },
+    text: "Алекс: Короче, Георгин вырубилась и её словно ёлочку нарядили! Мишура, гирлянды...\nМайкл: Мгм...",
+    next: "twin1"
   },
 
+  twin1: {
+      background: "images/main.png",
+      character: {
+      image: "images/twin2.png",
+      alt: "twin",
+      scale: 1.7,
+      x: 0,
+      y: -300
+    },
+    text: "...",
+    next: "window1"
+  },
+
+  crow: {
+    background: "images/main.png",
+    character: {
+      image: "images/crow.PNG",
+      alt: "crow",
+      scale: 1.7,
+      x: 0,
+      y: -300
+    },
+    text: "Кроу: Хрррр мимими... Хррр мимими...",
+    next: "crow1"
+  },
+  
+  crow: {
+    background: "images/main.png",
+    character: {
+      image: "images/crow.PNG",
+      alt: "crow",
+      scale: 1.7,
+      x: 0,
+      y: -300
+    },
+    text: "Вы решаете его не будить.",
+    next: "window1"
+  },
+
+  cable: {
+    background: "images/main.png",
+    text: "Кажется, это самый громкий уголок главного зала.",
+    next: "cable1"
+  },
+
+  cable1: {    
+    background: "images/main.png",
+    character: {
+      image: "images/cain.png",
+      alt: "cain",
+      scale: 1.7,
+      x: 0,
+      y: -300
+    },
+    text: "Каин: Господи, дай мне сил пережить это утро...",
+    next: "cable2"
+  },
+
+cable2: {    
+    background: "images/main.png",
+    character: {
+      image: "images/cain.png",
+      alt: "cain",
+      scale: 1.7,
+      x: 0,
+      y: -300
+    },
+    text: "Каин: И, пожалуйста, сделай так, чтобы Авель сегодня молчал.",
+    next: "cable3"
+  },
+
+cable3: {    
+    background: "images/main.png",
+    character: {
+      image: "images/abel.png",
+      alt: "abel",
+      scale: 1.7,
+      x: 0,
+      y: -300
+    },
+    text: "Авель: С Новым годом, ублюдок!",
+    next: "cable4"
+  },
+
+cable4: {    
+    background: "images/main.png",
+    character: {
+      image: "images/abel.png",
+      alt: "abel",
+      scale: 1.7,
+      x: 0,
+      y: -300
+    },
+    text: "Авель: Чего смотришь? Тебе тоже могу показать!",
+    next: "window1"
+  },
+  
   ending: {
     background: "images/test image.jpg",
     character: null,
