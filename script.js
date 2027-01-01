@@ -385,7 +385,7 @@ twin: {
       alt: "twin",
       scale: 1.7,
       x: 0,
-      y: -100
+      y: 0
     },
     text: "Алекс: Короче, Георгин вырубилась и её словно ёлочку нарядили! Мишура, гирлянды...\nМайкл: Мгм...",
     next: "twin1"
@@ -398,7 +398,7 @@ twin: {
       alt: "twin",
       scale: 1.7,
       x: 0,
-      y: -100
+      y: 0
     },
     text: "...",
     next: "window1"
@@ -422,9 +422,9 @@ twin: {
     character: {
       image: "images/crow.PNG",
       alt: "crow",
-      scale: 4.0,
+      scale: 3.0,
       x: 0,
-      y: -50
+      y: 0
     },
     text: "Вы решаете его не будить.",
     next: "window1"
@@ -503,7 +503,7 @@ cable4: {
       alt: "lament",
       scale: 1.5,
       x: 0,
-      y: -200
+      y: -100
     },
     text: "Ламент: ...\n(Видимо, он неплохо провёл время с друзьями.)",
     next: "hallway2"
@@ -516,7 +516,7 @@ cable4: {
       alt: "dahlia",
       scale: 1.5,
       x: 0,
-      y: -200
+      y: -100
     },
     text: "Д-р. Георгин: *нечленораздельные звуки*.",
     next: "hallway3"
@@ -564,9 +564,9 @@ cable4: {
     character: {
       image: "images/cimmerian.png",
       alt: "cimmerian",
-      scale: 1.6,
+      scale: 1.2,
       x: 0,
-      y: -230
+      y: -150
     },
     text: "Д-р. Киммериан: Аккуратнее гирлянду сматывай, не дёргай её с корнем! А вы с ёлкой осторожнее, не поцарапайте стены, недавно же перекрасили!",
     next: "cimm1"
@@ -577,9 +577,9 @@ cable4: {
     character: {
       image: "images/cimmerian.png",
       alt: "cimmerian",
-      scale: 1.6,
+      scale: 1.2,
       x: 0,
-      y: -230
+      y: -150
     },
     jump: true,
     text: "Д-р. Киммериан: О боже... *Замечает вас и поворачивает голову в вашу сторону.* А вы чего встали? Поздравляю с тем, что пережили вчерашний корпоратив... Хотя, судя по вам, корпоратив пережил вас, а не наоборот. Прошу, умойтесь.",
@@ -616,9 +616,9 @@ cable4: {
     character: {
       image: "images/doof1.png",
       alt: "fufel",
-      scale: 1.7,
+      scale: 1.3,
       x: 0,
-      y: -230
+      y: -200
     },
     text: "(Чёрт возьми, у нас Фуфел в текстурах застрял!)",
     next: "rest"
@@ -629,9 +629,9 @@ cable4: {
     character: {
       image: "images/king.png",
       alt: "king",
-      scale: 1.7,
+      scale: 1.5,
       x: 0,
-      y: -230
+      y: -200
     },
     text: "(Кажется, он занят. Не следует его беспокоить.)",
     next: "rest"
@@ -642,9 +642,9 @@ cable4: {
     character: {
       image: "images/spark.png",
       alt: "o511",
-      scale: 1.7,
+      scale: 1.3,
       x: 0,
-      y: -230
+      y: -100
     },
     jump: true,
     text: "O5-11 'Искра': Три случая слепоты из-за контрафактной алкогольной продукции, несколько десятков случаев пьяных драк и поножовщин, и 30 случаев травматической ампутации рук и глаз из-за пиротехники. Можно хоть ОДИН спокойный Новый год?",
@@ -656,9 +656,9 @@ cable4: {
     character: {
       image: "images/dado.png",
       alt: "dado",
-      scale: 1.5,
+      scale: 1.3,
       x: 0,
-      y: -230
+      y: -150
     },
     text: "дадо: прив, праздник закончиться, а бизнес дадо нет",
     next: "dado1"
@@ -669,9 +669,9 @@ cable4: {
     character: {
       image: "images/dado.png",
       alt: "dado",
-      scale: 1.5,
+      scale: 1.3,
       x: 0,
-      y: -230
+      y: -150
     },
     text: "дадо: ты доверяешь дадо?",
     next: "dado2"
@@ -690,7 +690,7 @@ cable4: {
       alt: "lear",
       scale: 1.9,
       x: 0,
-      y: -230
+      y: -170
     },
     text: "Д-р. Шрёдингер: Хррр мимми... Хррр мимими...",
     next: "couch1"
@@ -703,14 +703,14 @@ cable4: {
       alt: "lear",
       scale: 1.9,
       x: 0,
-      y: -230
+      y: -170
     },
     text: "SCP-507: Этот Новый Год я всё-таки встретил в своей реальности.",
     next: "rest"
   },
   
   cell: {
-    background: "images/035bg.png",
+    background: "images/035bg.jpg",
     text: "Хорошо, что на Новый Год нарушения условий содержания не так страшны. Наверное.",
     next: "cell1"
   },
@@ -720,9 +720,9 @@ cable4: {
     character: {
       image: "images/035_pose№1.png",
       alt: "035",
-      scale: 1.7,
+      scale: 1.5,
       x: 0,
-      y: -230
+      y: -170
     },
     text: "SCP-035: ...Неплохо-неплохо. Не стоит в сравнение с тем терпким, элегантным вкусом Испании или Италии, но это лучше, чем ничего, всё-таки такое торжество!",
     next: "cell2"
@@ -733,9 +733,9 @@ cable4: {
     character: {
       image: "images/035_pose№2.png",
       alt: "035",
-      scale: 1.7,
+      scale: 1.5,
       x: 0,
-      y: -230
+      y: -170
     },
     text: "SCP-035: О, неужели пожаловали гости? Слушай, дружище, ты же достаточно прогулялся по комплексу, скажи, там уже всех накрыло? Ты, вроде, ничего, молодцом держишься. Мне бы хоть одну забродившую душу сыскать...",
     next: "cell3"
@@ -746,9 +746,9 @@ cable4: {
     character: {
       image: "images/035_pose№2.1.png",
       alt: "035",
-      scale: 1.9,
+      scale: 1.5,
       x: 0,
-      y: -230
+      y: -170
     },
     jump: true,
     text: "SCP-035: Н3 ρ0бей, выπ3й ĉ0 мн0й, н3 π0ж4Л33шь!",
@@ -766,9 +766,9 @@ cable4: {
     character: {
       image: "images/marion.png",
       alt: "marion",
-      scale: 1.7,
+      scale: 1.5,
       x: 0,
-      y: -230
+      y: -170
     },
     text: "Мэрион Уиллер: Хотя бы раз в году они всё-таки собирают отдел иронии.",
     next: "office2"
@@ -779,9 +779,9 @@ cable4: {
     character: {
       image: "images/marion.png",
       alt: "marion",
-      scale: 1.7,
+      scale: 1.5,
       x: 0,
-      y: -230
+      y: -170
     },
     text: "Вы согласно киваете, затем переводите взгляд в другой конец кабинета.",
     next: "office3"
@@ -792,7 +792,7 @@ cable4: {
     character: {
       image: "images/sheen.png",
       alt: "sheen",
-      scale: 3.0,
+      scale: 2.3,
       x: -300,
       y: -230
     },
@@ -876,9 +876,9 @@ cable4: {
     character: {
       image: "images/gibbs.png",
       alt: "gibbs",
-      scale: 1.6,
+      scale: 1.5,
       x: 0,
-      y: -230
+      y: -170
     },
     text: "Д-р. Гиббс: Меня с крыши выгнали, сказали чтобы я шла к себе в каюту, а не... шаталась где не попадя.",
     next: "exit2"
@@ -889,9 +889,9 @@ cable4: {
     character: {
       image: "images/gibbs.png",
       alt: "gibbs",
-      scale: 1.6,
+      scale: 1.5,
       x: 0,
-      y: -230
+      y: -170
     },
     jump: true,
     text: "Д-р. Гиббс: ...к слову, не советую туда выходить. Холодно.",
@@ -915,9 +915,9 @@ cable4: {
     character: {
       image: "images/sayan.png",
       alt: "gibbs",
-      scale: 1.6,
+      scale: 1.8,
       x: 0,
-      y: -230
+      y: -180
     },
     text: "Саян: 15 мая 2026 года что-то произошло.",
     next: "outside2"
@@ -934,9 +934,9 @@ cable4: {
     character: {
       image: "images/benji.png",
       alt: "benji",
-      scale: 1.6,
+      scale: 1.4,
       x: 0,
-      y: -230
+      y: -170
     },
     text: "Д-р. Кондраки: *Он выглядит нетрезвым, но смотрит настолько недружелюбно, что с ним неохота начинать диалог.*",
     next: "outside4"
@@ -947,9 +947,9 @@ cable4: {
     character: {
       image: "images/benji.png",
       alt: "benji",
-      scale: 1.6,
+      scale: 1.4,
       x: 0,
-      y: -230
+      y: -170
     },
     jump: true,
     text: "Д-р. Кондраки: Тебе нечем заняться?! *Отворачивается, явно недовольный, что его потревожили.*",
