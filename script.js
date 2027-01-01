@@ -1,13 +1,13 @@
 
 const story = {
   intro: {
-    background: "images/test image.jpg",
+    background: "images/under.png",
     text: "Вы просыпаетесь под столом конференц-зала Зоны 19. Вы не помните, как здесь оказались, и почему по вашей голове ползает карликовая мартышка.",
     next: "choice1"
   },
 
   choice1: {
-    background: "images/rest.png",
+    background: "images/main.png",
     text: "Собравшись с силами, вы поднимаетесь, вытряхиваете оливье из карманов и решаете осмотреться. Куда хотите заглянуть?",
     choices: [
       { label: "Посмотреть на стол", next: "table" },
@@ -18,25 +18,25 @@ const story = {
   },
 
   table: {
-    background: "images/test image.jpg",
+    background: "images/table.png",
     text: "На столе остались только жалкие объедки. Кажется, ваши коллеги голодали три дня перед праздником, чтобы уместить в себя побольше еды.",
     next: "table1"
   },
   
   table1: {
-    background: "images/test image.jpg",
+    background: "images/table.png",
     text: "Внезапно вы замечаете движение между тарелок...",
     next: "rat"
   },
   
   rat: {
-    background: "images/test image.jpg",
+    background: "images/table.png",
     character: {
       image: "images/rat.png",
       alt: "R.A.T.",
       scale: 1.2,
       x: 0,
-      y: -100
+      y: -300
     },
     text: "[УСИК-М] — С но-вым го-дом.",
     next: "rat1"
@@ -49,14 +49,14 @@ const story = {
       alt: "R.A.T.",
       scale: 1.2,
       x: 0,
-      y: -100
+      y: -300
     },
     text: "[УСИК-М] Надеюсь, челове-чество в этом го-ду наконец-то вым-рет из админис-тративного списка.",
     next: "table2"
   },
 
   table2: {
-    background: "images/rest.png",
+    background: "images/table.png",
     text: "Нервно кивнув головой, вы решаете не искушать судьбу и осмотреться дальше.",
     choices: [
       { label: "Посмотреть прямо", next: "drew" },
@@ -67,78 +67,78 @@ const story = {
   },
 
   drew: {
-    background: "images/outside.png",
+    background: "images/main.png",
     character: {
       image: "images/andrewflamel.png",
       alt: "Andrew + Flamel",
       scale: 2.0,
       x: 0,
-      y: -100
+      y: -200
     },
     text: "*бдзябдбдбульбульбуль грррррбульбуль",
     next: "drew1"
   },
 
   drew1: {
-    background: "images/outside.png",
+    background: "images/main.png",
     character: {
       image: "images/andrewflamel.png",
       alt: "Andrew + Flamel",
       scale: 2.0,
       x: 0,
-      y: -100
+      y: -200
     },
     text: "Вы решаете не мешать Эндрю и Фламелю выяснять отношения.",
     next: "table2"
   },
 
    jerry: {
-    background: "images/outside.png",
+    background: "images/main.png",
     character: {
       image: "images/jeremy.PNG",
       alt: "Chudov",
-      scale: 1.2,
+      scale: 1.7,
       x: 0,
-      y: -30
+      y: -200
     },
     text: "Джереми Развлечудов: Ого. Привет-привет, друг! Счастливого Рождества.",
     next: "jerry1"
   },
 
    jerry1: {
-    background: "images/outside.png",
+    background: "images/main.png",
     character: {
       image: "images/jeremy.PNG",
       alt: "Chudov",
-      scale: 1.2,
+      scale: 1.7,
       x: 0,
-      y: -30
+      y: -200
     },
     text: "Джереми Развлечудов: Не спрашивай, почему я здесь.",
     next: "table2"
   },
 
   gale: {
-    background: "images/rest.png",
+    background: "images/main.png",
     character: {
-      image: "images/gale.png",
+      image: "images/main.png",
       alt: "Gale",
       scale: 1.5,
       x: 0,
-      y: -100
+      y: -150
     },
     text: "Д-р Реган: Чудесный праздник неподвластен моей печени.",
     next: "gale1"
   },
 
   gale1: {
-    background: "images/rest.png",
+    background: "images/main.png",
     character: {
       image: "images/gale.png",
       alt: "Gale",
       scale: 1.5,
       x: 0,
-      y: -100
+      y: -150
     },
     text: "Д-р Реган: И языку тозе.",
     next: "table2"
@@ -203,9 +203,9 @@ const story = {
     character: {
       image: "images/gay.png",
       alt: "Gay",
-      scale: 1.5,
+      scale: 1.7,
       x: 0,
-      y: -100
+      y: -300
     },
     text: "Клеф: Брайт, слезь с меня, иначе я сейчас обоссусь. Последняя бутылка шампанского явно была лишней.",
     next: "gay2"
@@ -216,9 +216,9 @@ const story = {
     character: {
       image: "images/gay.png",
       alt: "Gay",
-      scale: 1.5,
+      scale: 1.7,
       x: 0,
-      y: -100
+      y: -300
     },
     text: "Брайт: Можешь обоссаться, я разрешаю. У меня всё болит после конкурса танцев, я и пальцем сейчас не пошевелю.",
     next: "gay3"
@@ -229,11 +229,49 @@ const story = {
     character: {
       image: "images/gay.png",
       alt: "Gay",
-      scale: 1.5,
+      scale: 1.7,
       x: 0,
-      y: -100
+      y: -300
     },
     text: "Клеф: Вот засранец.",
+    next: "tree3"
+  },
+
+  bist: {
+    background: "images/test image.jpg",
+    text: "Только заглянув за ёлку, вы поняли: ОВБ не дремлет.",
+    next: "bist1"
+  },
+
+  bist1: {
+    background: "images/rest.png",
+    character: {
+      image: "images/nataosobist.PNG",
+      alt: "Bist",
+      scale: 1.7,
+      x: 0,
+      y: -300
+    },
+    text: "Наталья: Вы задержаны за подозрение в соучастии духу нового года!",
+    next: "bist2"
+  },
+
+  bist2: {
+    background: "images/rest.png",
+    character: {
+      image: "images/nataosobist.PNG",
+      alt: "Bist",
+      scale: 1.7,
+      x: 0,
+      y: -300
+    },
+    text: "Особист: Дальше проход закрыт!",
+    next: "bist3"
+  },
+
+  bist 3: {
+    background: "images/test image.jpg",
+    text: "Заплатив штраф за несанкционированное праздничное настроение, вы удаляетесь.",
     next: "tree3"
   },
   
