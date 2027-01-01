@@ -50,6 +50,7 @@ const story = {
       x: 0,
       y: -300
     },
+    jump: true,
     text: "[УСИК-М] Надеюсь, челове-чество в этом го-ду наконец-то вым-рет из админис-тративного списка.",
     next: "table2"
   },
@@ -113,6 +114,7 @@ const story = {
       x: 0,
       y: -220
     },
+    jump: true,
     text: "Джереми Развлечудов: Не спрашивай, почему я здесь.",
     next: "table2"
   },
@@ -173,7 +175,7 @@ const story = {
     character: {
       image: "images/bumaro.png",
       alt: "Bumaro",
-      scale: 1.7,
+      scale: 1.5,
       x: 0,
       y: -100
     },
@@ -206,6 +208,7 @@ const story = {
       x: 0,
       y: -170
     },
+    jump: true,
     text: "Клеф: Брайт, слезь с меня, иначе я сейчас обоссусь. Последняя бутылка шампанского явно была лишней.",
     next: "gay2"
   },
@@ -247,10 +250,11 @@ const story = {
     character: {
       image: "images/nataosobist.PNG",
       alt: "Bist",
-      scale: 1.7,
+      scale: 1.5,
       x: 0,
       y: -150
     },
+    jump: true,
     text: "Наталья: Вы задержаны за подозрение в соучастии духу нового года!",
     next: "bist2"
   },
@@ -260,10 +264,11 @@ const story = {
     character: {
       image: "images/nataosobist.PNG",
       alt: "Bist",
-      scale: 1.7,
+      scale: 1.5,
       x: 0,
       y: -150
     },
+    jump: true,
     text: "Особист: Дальше проход закрыт!",
     next: "bist3"
   },
@@ -273,7 +278,7 @@ const story = {
     character: {
       image: "images/nataosobist.PNG",
       alt: "Bist",
-      scale: 1.7,
+      scale: 1.5,
       x: 0,
       y: -150
     },
@@ -311,6 +316,7 @@ const story = {
       { label: "Вернуться", next: "choice1" }
       ]
   },
+  
 mur: {
   background: "images/main.png",
   text: "В ноздри ударяет знакомый запах сигарет.",
@@ -322,9 +328,9 @@ mur1: {
     character: {
       image: "images/murphy.png",
       alt: "Murphy",
-      scale: 1.5,
+      scale: 1.4,
       x: 0,
-      y: -200
+      y: -100
     },
     text: "Закон Мёрфи: Даже такому парню, как я, нужен отдых. Хоть и такой маленький.",
     next: "mur2"
@@ -335,9 +341,9 @@ mur1: {
     character: {
       image: "images/murphy.png",
       alt: "Murphy",
-      scale: 1.5,
+      scale: 1.4,
       x: 0,
-      y: -200
+      y: -100
     },
     text: "Закон Мёрфи: Ты хочешь сигарету? Прости, это была последняя у меня.",
     next: "window1"
@@ -350,7 +356,7 @@ twin: {
       alt: "twin",
       scale: 1.7,
       x: 0,
-      y: -300
+      y: -100
     },
     text: "Алекс: Короче, Георгин вырубилась и её словно ёлочку нарядили! Мишура, гирлянды...\nМайкл: Мгм...",
     next: "twin1"
@@ -363,7 +369,7 @@ twin: {
       alt: "twin",
       scale: 1.7,
       x: 0,
-      y: -300
+      y: -100
     },
     text: "...",
     next: "window1"
@@ -374,9 +380,9 @@ twin: {
     character: {
       image: "images/crow.PNG",
       alt: "crow",
-      scale: 2.5,
+      scale: 4.0,
       x: 0,
-      y: -150
+      y: -50
     },
     text: "Кроу: Хрррр мимими... Хррр мимими...",
     next: "crow1"
@@ -387,7 +393,7 @@ twin: {
     character: {
       image: "images/crow.PNG",
       alt: "crow",
-      scale: 2.5,
+      scale: 4.0,
       x: 0,
       y: -50
     },
@@ -423,6 +429,7 @@ cable2: {
       x: 0,
       y: -230
     },
+    jump: true,
     text: "Каин: И, пожалуйста, сделай так, чтобы Авель сегодня молчал.",
     next: "cable3"
   },
@@ -449,6 +456,7 @@ cable4: {
       x: 0,
       y: -230
     },
+    jump: true,
     text: "Авель: Чего смотришь? Тебе тоже могу показать!",
     next: "window1"
   },
@@ -464,9 +472,9 @@ cable4: {
     character: {
       image: "images/lament.png",
       alt: "lament",
-      scale: 1.9,
+      scale: 1.5,
       x: 0,
-      y: -230
+      y: -200
     },
     text: "Ламент: ...\n(Видимо, он неплохо провёл время с друзьями.)",
     next: "hallway2"
@@ -477,9 +485,9 @@ cable4: {
     character: {
       image: "images/dahlia.png",
       alt: "dahlia",
-      scale: 1.9,
+      scale: 1.5,
       x: 0,
-      y: -230
+      y: -200
     },
     text: "Д-р. Георгин: *нечленораздельные звуки*.",
     next: "hallway3"
@@ -517,7 +525,8 @@ cable4: {
       x: 0,
       y: -230
     },
-    text: "Пипа: *Крадёт из сумки бумаги.*\nД-р. Алиот: ЭЙ, ВЕРНИ!",
+    jump: true,
+    text: "Пипа: *Крадёт из коробки бумаги.*\nД-р. Алиот: ЭЙ, ВЕРНИ!",
     next: "hallway3"
   },
   
@@ -526,7 +535,7 @@ cable4: {
     character: {
       image: "images/cimmerian.png",
       alt: "cimmerian",
-      scale: 1.9,
+      scale: 1.6,
       x: 0,
       y: -230
     },
@@ -539,10 +548,11 @@ cable4: {
     character: {
       image: "images/cimmerian.png",
       alt: "cimmerian",
-      scale: 1.9,
+      scale: 1.6,
       x: 0,
       y: -230
     },
+    jump: true,
     text: "Д-р. Киммериан: О боже... *Замечает вас и поворачивает голову в вашу сторону.* А вы чего встали? Поздравляю с тем, что пережили вчерашний корпоратив... Хотя, судя по вам, корпоратив пережил вас, а не наоборот. Прошу, умойтесь.",
     next: "hallway3"
   },
@@ -559,7 +569,7 @@ cable4: {
       { label: "Вернуться", next: "hallway3" }
       ]
   },
-
+  
   rest: {
     background: "images/rest.png",
     text: "В комнате отдыха тихо и уютно. Здесь хочется остаться на подольше.",
@@ -577,7 +587,7 @@ cable4: {
     character: {
       image: "images/king.png",
       alt: "king",
-      scale: 1.9,
+      scale: 1.7,
       x: 0,
       y: -230
     },
@@ -590,10 +600,11 @@ cable4: {
     character: {
       image: "images/spark.png",
       alt: "o511",
-      scale: 1.9,
+      scale: 1.7,
       x: 0,
       y: -230
     },
+    jump: true,
     text: "O5-11 'Искра': Три случая слепоты из-за контрафактной алкогольной продукции, несколько десятков случаев пьяных драк и поножовщин, и 30 случаев травматической ампутации рук и глаз из-за пиротехники. Можно хоть ОДИН спокойный Новый год?",
     next: "rest"
   },
@@ -603,7 +614,7 @@ cable4: {
     character: {
       image: "images/dado.png",
       alt: "dado",
-      scale: 1.9,
+      scale: 1.5,
       x: 0,
       y: -230
     },
@@ -616,7 +627,7 @@ cable4: {
     character: {
       image: "images/dado.png",
       alt: "dado",
-      scale: 1.9,
+      scale: 1.5,
       x: 0,
       y: -230
     },
@@ -663,11 +674,11 @@ cable4: {
   },
 
   cell1: {
-    background: "images/035bg.png",
+    background: "images/035bg.jpg",
     character: {
       image: "images/035_pose№1.png",
       alt: "035",
-      scale: 1.9,
+      scale: 1.7,
       x: 0,
       y: -230
     },
@@ -676,11 +687,11 @@ cable4: {
   },
   
   cell2: {
-    background: "images/035bg.png",
+    background: "images/035bg.jpg",
     character: {
       image: "images/035_pose№2.png",
       alt: "035",
-      scale: 1.9,
+      scale: 1.7,
       x: 0,
       y: -230
     },
@@ -689,7 +700,7 @@ cable4: {
   },   
 
   cell3: {
-    background: "images/035bg.png",
+    background: "images/035bg.jpg",
     character: {
       image: "images/035_pose№2.1.png",
       alt: "035",
@@ -697,6 +708,7 @@ cable4: {
       x: 0,
       y: -230
     },
+    jump: true,
     text: "SCP-035: Н3 ρ0бей, выπ3й ĉ0 мн0й, н3 π0ж4Л33шь!",
     next: "choice2"
   },   
@@ -712,7 +724,7 @@ cable4: {
     character: {
       image: "images/marion.png",
       alt: "marion",
-      scale: 1.9,
+      scale: 1.7,
       x: 0,
       y: -230
     },
@@ -725,7 +737,7 @@ cable4: {
     character: {
       image: "images/marion.png",
       alt: "marion",
-      scale: 1.9,
+      scale: 1.7,
       x: 0,
       y: -230
     },
@@ -738,8 +750,8 @@ cable4: {
     character: {
       image: "images/sheen.png",
       alt: "sheen",
-      scale: 1.9,
-      x: 0,
+      scale: 3.0,
+      x: -300,
       y: -230
     },
     text: "Д-р. Риильныст: ...",
@@ -757,10 +769,11 @@ cable4: {
     character: {
       image: "images/talloran.png",
       alt: "talloran",
-      scale: 1.9,
+      scale: 1.6,
       x: 0,
       y: -230
     },
+    jump: true,
     text: "Исс. Таллоран: Они пытались запретить мне пить, сволочи!",
     next: "room2"
   },
@@ -770,7 +783,7 @@ cable4: {
     character: {
       image: "images/3999.png",
       alt: "3999",
-      scale: 1.9,
+      scale: 2.0,
       x: 0,
       y: -230
     },
@@ -789,7 +802,7 @@ cable4: {
     character: {
       image: "images/skirk.png",
       alt: "skirk",
-      scale: 1.9,
+      scale: 1.5,
       x: 0,
       y: -230
     },
@@ -802,24 +815,111 @@ cable4: {
     character: {
       image: "images/skirk.png",
       alt: "skirk",
-      scale: 1.9,
+      scale: 1.6,
       x: 0,
       y: -230
     },
     text: "(Он стучался в дверь, но никто не пришёл.)",
     next: "choice2"
   },
+
+  exit: {
+    background: "images/hallway.png",
+    text: "Вы слышите, как кто-то стучит зубами.",
+    next: "exit1"
+  },
+
+  exit1: {
+    background: "images/hallway.png",
+    character: {
+      image: "images/gibbs.png",
+      alt: "gibbs",
+      scale: 1.6,
+      x: 0,
+      y: -230
+    },
+    text: "Д-р. Гиббс: Меня с крыши выгнали, сказали чтобы я шла к себе в каюту, а не... шаталась где не попадя.",
+    next: "exit2"
+  },
+
+  exit2: {
+    background: "images/hallway.png",
+    character: {
+      image: "images/gibbs.png",
+      alt: "gibbs",
+      scale: 1.6,
+      x: 0,
+      y: -230
+    },
+    jump: true,
+    text: "Д-р. Гиббс: ...к слову, не советую туда выходить. Холодно.",
+    next: "exit3"
+  },
+
+  exit3: {
+    background: "images/hallway.png",
+    text: "Пожелав Д-ру Гиббс поскорее согреться, вы выходите на улицу.",
+    next: "outside"
+  },
+
+  outside: {
+    background: "images/outside.png",
+    text: "Как и говорила Гиббс, здесь довольно холодно.\nВаше внимание привлекает загадочная незнакомка.",
+    next: "outside1"
+  },
+  
+  outside1: {
+    background: "images/outside.png",
+    character: {
+      image: "images/sayan.png",
+      alt: "gibbs",
+      scale: 1.6,
+      x: 0,
+      y: -230
+    },
+    text: "Саян: 15 мая 2026 года что-то произошло.",
+    next: "outside2"
+  },
+  
+  outside2: {
+    background: "images/outside.png",
+    text: "Впрочем, стоящий неподалёку мужчина тоже не выглядит нормальным.",
+    next: "outside3"
+  },
+
+  outside3: {
+    background: "images/outside.png",
+    character: {
+      image: "images/benji.png",
+      alt: "benji",
+      scale: 1.6,
+      x: 0,
+      y: -230
+    },
+    text: "Д-р. Кондраки: *Он выглядит нетрезвым, но смотрит настолько недружелюбно, что с ним неохота начинать диалог.*",
+    next: "outside4"
+  },
+
+  outside4: {
+    background: "images/outside.png",
+    character: {
+      image: "images/benji.png",
+      alt: "benji",
+      scale: 1.6,
+      x: 0,
+      y: -230
+    },
+    jump: true,
+    text: "Д-р. Кондраки: Тебе нечем заняться?! *Отворачивается, явно недовольный, что его потревожили.*",
+    next: "ending"
+  },
   
   ending: {
-    background: "images/test image.jpg",
-    character: null,
-    text: "На этом ваша история заканчивается. Спасибо за игру!",
+    background: "images/outside.png",
+    text: "От грозных слов Кондраки у вас не выдержало сердце. На этом ваша история заканчивается. Спасибо за игру!",
     next: null
   }
 };
-
-
-// ЭЛЕМЕНТЫ САЙТА
 
 const screens = Object.fromEntries(
   ["title", "settings", "authors", "intro", "choice", "branch"].map(name => [
@@ -1002,6 +1102,10 @@ function showScene(sceneName) {
 
   setCharacter(scene.character);
 
+  if (scene.jump) {
+    jumpCharacter();
+    }
+  
   document.getElementById("branch-text").textContent = scene.text;
 
   branchNextButton.hidden = !scene.next;
@@ -1050,6 +1154,21 @@ function setFirefliesEnabled(enabled) {
   );
 }
 
+function jumpCharacter() {
+    const sprite = document.getElementById("branch-character");
+
+    if (!sprite || sprite.hidden) return;
+
+    sprite.classList.remove("jumping");
+
+    void sprite.offsetWidth;
+
+    sprite.classList.add("jumping");
+
+    sprite.addEventListener("animationend", () => {
+        sprite.classList.remove("jumping");
+    }, { once: true });
+}
 
 // СНЕГОПАД
 
