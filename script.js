@@ -36,7 +36,7 @@ const story = {
       alt: "R.A.T.",
       scale: 1.2,
       x: 0,
-      y: -30
+      y: -100
     },
     text: "[УСИК-М] — С но-вым го-дом.",
     next: "rat1"
@@ -49,7 +49,7 @@ const story = {
       alt: "R.A.T.",
       scale: 1.2,
       x: 0,
-      y: -30
+      y: -100
     },
     text: "[УСИК-М] Надеюсь, челове-чество в этом го-ду наконец-то вым-рет из админис-тративного списка.",
     next: "table2"
@@ -71,22 +71,22 @@ const story = {
     character: {
       image: "images/andrewflamel.png",
       alt: "Andrew + Flamel",
-      scale: 1.2,
+      scale: 2.0,
       x: 0,
-      y: -30
+      y: -100
     },
     text: "*бдзябдбдбульбульбуль грррррбульбуль",
     next: "drew1"
   },
 
-  drew: {
+  drew1: {
     background: "images/outside.png",
     character: {
       image: "images/andrewflamel.png",
       alt: "Andrew + Flamel",
-      scale: 1.2,
+      scale: 2.0,
       x: 0,
-      y: -30
+      y: -100
     },
     text: "Вы решаете не мешать Эндрю и Фламелю выяснять отношения.",
     next: "table2"
@@ -123,22 +123,22 @@ const story = {
     character: {
       image: "images/gale.png",
       alt: "Gale",
-      scale: 1.2,
+      scale: 1.5,
       x: 0,
-      y: -30
+      y: -100
     },
     text: "Д-р Реган: Чудесный праздник неподвластен моей печени.",
     next: "gale1"
   },
 
-  gale: {
+  gale1: {
     background: "images/rest.png",
     character: {
       image: "images/gale.png",
       alt: "Gale",
-      scale: 1.2,
+      scale: 1.5,
       x: 0,
-      y: -30
+      y: -100
     },
     text: "Д-р Реган: И языку тозе.",
     next: "table2"
