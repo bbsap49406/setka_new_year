@@ -12,6 +12,7 @@ const story = {
     choices: [
       { label: "Посмотреть на стол", next: "table" },
       { label: "Подойти к ёлке", next: "tree" },
+      { label: "Подойти к окну", next: "hallway" },
       { label: "Выйти в коридор", next: "hallway" }
     ]
   },
@@ -33,9 +34,9 @@ const story = {
     character: {
       image: "images/rat.png",
       alt: "R.A.T.",
-      scale: 1,
+      scale: 1.2,
       x: 0,
-      y: 0
+      y: -30
     },
     text: "[УСИК-М] — С но-вым го-дом.",
     next: "rat1"
@@ -46,14 +47,103 @@ const story = {
     character: {
       image: "images/rat.png",
       alt: "R.A.T.",
-      scale: 1,
+      scale: 1.2,
       x: 0,
-      y: 0
+      y: -30
     },
     text: "[УСИК-М] Надеюсь, челове-чество в этом го-ду наконец-то вым-рет из админис-тративного списка.",
     next: "table2"
   },
 
+  table2: {
+    background: "images/rest.png",
+    text: "Нервно кивнув головой, вы решаете не искушать судьбу и осмотреться дальше.",
+    choices: [
+      { label: "Посмотреть прямо", next: "drew" },
+      { label: "Посмотреть налево", next: "jerry" },
+      { label: "Посмотреть направо", next: "gale" },
+      { label: "Вернуться", next: "choice1" }
+      ]
+  },
+
+  drew: {
+    background: "images/outside.png",
+    character: {
+      image: "images/andrewflamel.png",
+      alt: "Andrew + Flamel",
+      scale: 1.2,
+      x: 0,
+      y: -30
+    },
+    text: "*бдзябдбдбульбульбуль грррррбульбуль",
+    next: "drew1"
+  },
+
+  drew: {
+    background: "images/outside.png",
+    character: {
+      image: "images/andrewflamel.png",
+      alt: "Andrew + Flamel",
+      scale: 1.2,
+      x: 0,
+      y: -30
+    },
+    text: "Вы решаете не мешать Эндрю и Фламелю выяснять отношения.",
+    next: "table2"
+  },
+
+   jerry: {
+    background: "images/outside.png",
+    character: {
+      image: "images/jeremy.png",
+      alt: "Chudov",
+      scale: 1.2,
+      x: 0,
+      y: -30
+    },
+    text: "Джереми Развлечудов: Ого. Привет-привет, друг! Счастливого Рождества.",
+    next: "jerry1"
+  },
+
+   jerry1: {
+    background: "images/outside.png",
+    character: {
+      image: "images/jeremy.png",
+      alt: "Chudov",
+      scale: 1.2,
+      x: 0,
+      y: -30
+    },
+    text: "Джереми Развлечудов: Не спрашивай, почему я здесь.",
+    next: "table2"
+  },
+
+  gale: {
+    background: "images/rest.png",
+    character: {
+      image: "images/gale.png",
+      alt: "Gale",
+      scale: 1.2,
+      x: 0,
+      y: -30
+    },
+    text: "Д-р Реган: Чудесный праздник неподвластен моей печени.",
+    next: "gale1"
+  },
+
+  gale: {
+    background: "images/rest.png",
+    character: {
+      image: "images/gale.png",
+      alt: "Gale",
+      scale: 1.2,
+      x: 0,
+      y: -30
+    },
+    text: "Д-р Реган: И языку тозе.",
+    next: "table2"
+  },
+  
   second: {
     background: "images/branch-two-bg.jpg",
     character: {
