@@ -963,6 +963,25 @@ cable4: {
   }
 };
 
+function preloadStoryImages() {
+  const images = new Set();
+
+  Object.values(story).forEach(scene => {
+    if (scene.background) {
+      images.add(scene.background);
+    }
+
+    if (scene.character?.image) {
+      images.add(scene.character.image);
+    }
+  });
+
+  images.forEach(path => {
+    const img = new Image();
+    img.src = path;
+  });
+}
+
 const screens = Object.fromEntries(
   ["title", "settings", "authors", "intro", "choice", "branch"].map(name => [
     name,
@@ -1368,5 +1387,7 @@ setFirefliesEnabled(firefliesToggle.checked);
 
 
 // Запуск
+
+preloadStoryImages();
 
 showScreen("title");
