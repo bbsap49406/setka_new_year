@@ -3,30 +3,55 @@ const story = {
   intro: {
     background: "images/test image.jpg",
     text: "Вы просыпаетесь под столом конференц-зала Зоны 19. Вы не помните, как здесь оказались, и почему по вашей голове ползает карликовая мартышка.",
-    next: "choice"
+    next: "choice1"
   },
 
-  choice: {
-    background: "images/test image.jpg",
+  choice1: {
+    background: "images/rest.png",
     text: "Собравшись с силами, вы поднимаетесь, вытряхиваете оливье из карманов и решаете осмотреться. Куда хотите заглянуть?",
     choices: [
-      { label: "Первый вариант", next: "first" },
-      { label: "Второй вариант", next: "second" },
-      { label: "Третий вариант", next: "third" }
+      { label: "Посмотреть на стол", next: "table" },
+      { label: "Подойти к ёлке", next: "tree" },
+      { label: "Выйти в коридор", next: "hallway" }
     ]
   },
 
-  first: {
-    background: "images/branch-one-bg.jpg",
+  table: {
+    background: "images/test image.jpg",
+    text: "На столе остались только жалкие объедки. Кажется, ваши коллеги голодали три дня перед праздником, чтобы уместить в себя побольше еды.",
+    next: "table1"
+  },
+  
+  table1: {
+    background: "images/test image.jpg",
+    text: "Внезапно вы замечаете движение между тарелок...",
+    next: "rat"
+  },
+  
+  rat: {
+    background: "images/test image.jpg",
     character: {
-      image: "images/branch-one-character.png",
-      alt: "Персонаж первого варианта",
+      image: "images/rat.png",
+      alt: "R.A.T.",
       scale: 1,
       x: 0,
       y: 0
     },
-    text: "Текст первой ветки.",
-    next: "common_scene"
+    text: "[УСИК-М] — С но-вым го-дом.",
+    next: "rat1"
+  },
+  
+  rat1: {
+    background: "images/test image.jpg",
+    character: {
+      image: "images/rat.png",
+      alt: "R.A.T.",
+      scale: 1,
+      x: 0,
+      y: 0
+    },
+    text: "[УСИК-М] Надеюсь, челове-чество в этом го-ду наконец-то вым-рет из админис-тративного списка.",
+    next: "table2"
   },
 
   second: {
