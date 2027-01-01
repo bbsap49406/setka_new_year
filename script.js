@@ -793,7 +793,7 @@ cable4: {
       image: "images/sheen.png",
       alt: "sheen",
       scale: 2.3,
-      x: -300,
+      x: 0,
       y: -230
     },
     text: "Д-р. Риильныст: ...",
