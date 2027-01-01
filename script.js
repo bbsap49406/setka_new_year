@@ -42,7 +42,7 @@ const story = {
   },
   
   rat1: {
-    background: "images/table.jpg",
+    background: "images/table.png",
     character: {
       image: "images/rat.png",
       alt: "R.A.T.",
@@ -62,10 +62,39 @@ const story = {
       { label: "Посмотреть прямо", next: "drew" },
       { label: "Посмотреть налево", next: "jerry" },
       { label: "Посмотреть направо", next: "gale" },
+      { label: "Посмотреть аномалию", next: "fufel" },
       { label: "Вернуться", next: "choice1" }
       ]
   },
-
+  
+   fufel: {
+    background: "images/main.png",
+    character: {
+      image: "images/doof2.png",
+      alt: "fufel",
+      scale: 1.2,
+      x: 0,
+      y: -300
+    },
+    jump: true,
+    text: "Д-р. Фуфелшмерц: Ах гравитация/физика - бессердечная ты сволоч...\nПробовать пройти сквозь стену, попытка 1: провал...\nПопытка 2...",
+    next: "fufel1"
+  },
+  
+  fufel1: {
+    background: "images/main.png",
+    character: {
+      image: "images/doof2.png",
+      alt: "fufel",
+      scale: 1.2,
+      x: 0,
+      y: -300
+    },
+    jump: true,
+    text: "Д-р. Фуфелшмерц: Ха! *ИК!* А вы говорили не получится! *ИК*!",
+    next: "table2"
+  },
+  
   drew: {
     background: "images/main.png",
     character: {
@@ -578,9 +607,22 @@ cable4: {
       { label: "Посмотреть на незнакомца", next: "dado" },
       { label: "Подойти к начальству", next: "o511" },
       { label: "Проверить дальний угол", next: "king" },
+      { label: "Проверить аномалию", next: "fufelagain" },
       { label: "Вернуться", next: "choice2" }
       ]
   },  
+  fufelagain: {
+    background: "images/rest.png",
+    character: {
+      image: "images/doof1.png",
+      alt: "fufel",
+      scale: 1.7,
+      x: 0,
+      y: -230
+    },
+    text: "(Чёрт возьми, у нас Фуфел в текстурах застрял!)",
+    next: "rest"
+  },
   
   king: {
     background: "images/rest.png",
