@@ -958,8 +958,8 @@ cable4: {
   
   ending: {
     background: "images/outside.png",
-    text: "От грозных слов Кондраки у вас не выдержало сердце. На этом ваша история заканчивается. Спасибо за игру!",
-    next: null
+    text: "От грозных слов Кондраки у вас не выдержало сердце. На этом ваша история заканчивается. Нажмите на кнопку 'Далее', чтобы воскреснуть и изменить свою судьбу.",
+    next: "choice2"
   }
 };
 
@@ -1275,6 +1275,8 @@ function createSnowflake() {
 
   snowflake.className = "snowflake";
 
+  const snowToggle = document.getElementById("snow-toggle");
+
   snowflake.src = snowImages[
     Math.floor(Math.random() * snowImages.length)
   ];
@@ -1326,7 +1328,19 @@ function createSnowflake() {
 
 // Запуск снегопада
 
-setInterval(createSnowflake, snowSettings.interval);
+let snowInterval = null;
+
+function setSnowEnabled(enabled) {
+  if (enabled) {
+    if (snowInterval === null) {
+      snowInterval = setInterval(createSnowflake, snowSettings.interval);
+    }
+  } else {
+    clearInterval(snowInterval);
+    snowInterval = null;
+    snowContainer.replaceChildren();
+  }
+}
 
 
 // ОБРАБОТЧИКИ КНОПОК
@@ -1385,6 +1399,11 @@ firefliesToggle.addEventListener("change", () => {
 
 setFirefliesEnabled(firefliesToggle.checked);
 
+snowToggle.addEventListener("change", () => {
+  setSnowEnabled(snowToggle.checked);
+});
+
+setSnowEnabled(snowToggle.checked);
 
 // Запуск
 
