@@ -1342,6 +1342,13 @@ function setSnowEnabled(enabled) {
   }
 }
 
+const snowToggle = document.getElementById("snow-toggle");
+
+snowToggle.addEventListener("change", () => {
+  setSnowEnabled(snowToggle.checked);
+});
+
+setSnowEnabled(snowToggle.checked);
 
 // ОБРАБОТЧИКИ КНОПОК
 
@@ -1398,12 +1405,6 @@ firefliesToggle.addEventListener("change", () => {
 });
 
 setFirefliesEnabled(firefliesToggle.checked);
-
-snowToggle.addEventListener("change", () => {
-  setSnowEnabled(snowToggle.checked);
-});
-
-setSnowEnabled(snowToggle.checked);
 
 // Запуск
 
